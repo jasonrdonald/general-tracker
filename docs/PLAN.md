@@ -49,11 +49,11 @@ Source: the `day-to-day-expenses` SQLite backup (Android app DB, `user_version` 
 - Category management: rename, icon, colour, hide, and add custom categories (income or expense).
 - Transaction list: by month, search, filters (profile, category, date range, amount range), edit, delete, duplicate.
 - Reports (see §5).
+- Reminders for recurring payments, detected from history (see [REMINDERS.md](REMINDERS.md)).
 - Backup and restore (local file and Google Drive via SAF), and CSV export.
 
 **Later (v2)**
 - Budgets per category and profile with alerts.
-- Recurring transactions (rent, EMI, mobile recharge).
 - Multiple accounts per profile and transfers between them (the schema already supports this).
 - Home-screen widget for quick add, and a quick-settings tile.
 - Receipt photo attachment.
@@ -148,9 +148,10 @@ Settings: Profiles, Accounts, Categories, Import legacy backup, Backup/Restore,
 | 3 | Core UI | Profile switcher, transaction list with month sections, add/edit sheet with autocomplete, search and filters | 3–4 days |
 | 4 | Categories & profiles management | CRUD screens, icons and colours, grouping | 1–2 days |
 | 5 | Reports | Dashboard, category donut, monthly trend, YoY, payee report, profile comparison | 3–4 days |
+| 5b | Reminders | Recurring-payment reminders detected from history, notifications, auto-match, upcoming commitments. See [REMINDERS.md](REMINDERS.md) | 2–3 days |
 | 6 | Backup / export | Room DB file backup and restore, CSV export, PDF statement, WorkManager auto-backup | 1–2 days |
 | 7 | Polish & release | Dark theme, empty states, accessibility, R8, signed APK/AAB, sideload or Play internal testing | 1–2 days |
-| 8 | v2 | Budgets, recurring, widget, transfers, app lock | later |
+| 8 | v2 | Budgets, widget, transfers, app lock | later |
 
 ## 9. Testing & verification
 
